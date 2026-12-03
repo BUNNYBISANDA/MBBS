@@ -11,3 +11,4 @@ SC_cases_12_17_18_29-32.pdf
 dev-server.log
 shots-run.txt
 scripts/import/sc-batch2/shots-result.json
+__pycache__/
