@@ -1,0 +1,15 @@
+{
+  "name": "ayyas-notes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "import": "node --env-file=.env.local scripts/import/import.mjs",
+    "import:dry": "node scripts/import/import.mjs --dry"
+  },
+  "devDependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "axe-core": "^4.14.1",
+    "lighthouse": "^13.6.0",
+    "playwright-core": "^1.65.1"
+  }
+}
