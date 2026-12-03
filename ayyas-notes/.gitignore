@@ -4,3 +4,10 @@ export/
 node_modules/
 shots/
 .lighthouse/
+
+# regenerable renders of the source PDF and local test output
+export/_sc_pages2/
+SC_cases_12_17_18_29-32.pdf
+dev-server.log
+shots-run.txt
+scripts/import/sc-batch2/shots-result.json

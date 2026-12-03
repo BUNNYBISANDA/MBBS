@@ -1,0 +1,792 @@
+{
+ "taken": "2026-12-03T19:38:26.273Z",
+ "before": {
+  "notes": 49,
+  "maps": 14,
+  "categories": 38,
+  "media": 123,
+  "media_refs": 114,
+  "note_images": 107,
+  "map_images": 7,
+  "orphan_media": 13
+ },
+ "after": {
+  "notes": 54,
+  "maps": 19,
+  "categories": 38,
+  "media": 187,
+  "media_refs": 178,
+  "note_images": 171,
+  "map_images": 7,
+  "orphan_media": 13
+ },
+ "new_media_rows": 64,
+ "changes": {
+  "notes_new": [
+   "parotid-lump",
+   "pop-casts-lower-limb",
+   "pop-casts-upper-limb",
+   "submandibular-lump",
+   "intercostal-tube"
+  ],
+  "notes_changed": [
+   "external-fixators",
+   "post-mastectomy",
+   "thyroid-examination"
+  ],
+  "notes_moved": [
+   {
+    "slug": "ilizarov-fixator",
+    "from": "Surgery > Professorial appointment > Instruments & procedures",
+    "to": "Surgery > Professorial appointment > SURGE > Short cases > Orthopaedics"
+   },
+   {
+    "slug": "linear-fixator",
+    "from": "Surgery > Professorial appointment > Instruments & procedures",
+    "to": "Surgery > Professorial appointment > SURGE > Short cases > Orthopaedics"
+   },
+   {
+    "slug": "external-fixators",
+    "from": "Surgery > Professorial appointment > Instruments & procedures",
+    "to": "Surgery > Professorial appointment > SURGE > Short cases > Orthopaedics"
+   }
+  ],
+  "maps_new": [
+   "intercostal-tube",
+   "parotid-lump",
+   "pop-casts",
+   "post-mastectomy",
+   "submandibular-lump"
+  ],
+  "maps_changed": [
+   "thyroid-examination",
+   "external-fixators"
+  ],
+  "maps_moved": [
+   {
+    "slug": "external-fixators",
+    "from": "Surgery > Professorial appointment > Instruments & procedures",
+    "to": "Surgery > Professorial appointment > SURGE > Short cases > Orthopaedics"
+   }
+  ]
+ },
+ "audit": [
+  {
+   "case": 1,
+   "name": "Lump",
+   "note": "examination-of-a-lump",
+   "map": "lumps",
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Lumps",
+   "map_path": "Surgery > Professorial appointment > SURGE > Short cases > Lumps",
+   "folder": "Lumps",
+   "images": 0,
+   "map_images": 0,
+   "video": "N",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 2,
+   "name": "Lipoma",
+   "note": "lipoma",
+   "map": "lumps",
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Lumps",
+   "map_path": "Surgery > Professorial appointment > SURGE > Short cases > Lumps",
+   "folder": "Lumps",
+   "images": 3,
+   "map_images": 0,
+   "video": "Y",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 3,
+   "name": "Sebaceous cyst",
+   "note": "sebaceous-cyst",
+   "map": "lumps",
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Lumps",
+   "map_path": "Surgery > Professorial appointment > SURGE > Short cases > Lumps",
+   "folder": "Lumps",
+   "images": 1,
+   "map_images": 0,
+   "video": "Y",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 4,
+   "name": "Dermoid",
+   "note": "dermoid-cyst",
+   "map": "lumps",
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Lumps",
+   "map_path": "Surgery > Professorial appointment > SURGE > Short cases > Lumps",
+   "folder": "Lumps",
+   "images": 3,
+   "map_images": 0,
+   "video": "N",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 5,
+   "name": "Ganglion",
+   "note": "ganglion",
+   "map": "lumps",
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Lumps",
+   "map_path": "Surgery > Professorial appointment > SURGE > Short cases > Lumps",
+   "folder": "Lumps",
+   "images": 4,
+   "map_images": 0,
+   "video": "N",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 6,
+   "name": "Ulcer",
+   "note": "examination-of-an-ulcer",
+   "map": "ulcers",
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Ulcers",
+   "map_path": "Surgery > Professorial appointment > SURGE > Short cases > Ulcers",
+   "folder": "Ulcers",
+   "images": 0,
+   "map_images": 0,
+   "video": "N",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 7,
+   "name": "Melanoma",
+   "note": "malignant-melanoma",
+   "map": "ulcers",
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Ulcers",
+   "map_path": "Surgery > Professorial appointment > SURGE > Short cases > Ulcers",
+   "folder": "Ulcers",
+   "images": 3,
+   "map_images": 0,
+   "video": "N",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 8,
+   "name": "Thyroid",
+   "note": "thyroid-examination",
+   "map": "thyroid-examination",
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Thyroid",
+   "map_path": "Surgery > Professorial appointment > SURGE > Short cases > Thyroid",
+   "folder": "Thyroid",
+   "images": 19,
+   "map_images": 0,
+   "video": "Y",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 9,
+   "name": "Thyroidectomy post-op",
+   "note": "thyroidectomy-post-op",
+   "map": "thyroidectomy-post-op",
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Thyroid",
+   "map_path": "Surgery > Professorial appointment > SURGE > Short cases > Thyroid",
+   "folder": "Thyroid",
+   "images": 8,
+   "map_images": 0,
+   "video": "N",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 10,
+   "name": "Breast",
+   "note": "breast-examination",
+   "map": null,
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Breast",
+   "map_path": null,
+   "folder": "Breast",
+   "images": 20,
+   "map_images": 0,
+   "video": "N",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 11,
+   "name": "Mastectomy post-op",
+   "note": "mastectomy-post-op",
+   "map": null,
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Breast",
+   "map_path": null,
+   "folder": "Breast",
+   "images": 2,
+   "map_images": 0,
+   "video": "N",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 12,
+   "name": "Post mastectomy",
+   "note": "post-mastectomy",
+   "map": "post-mastectomy",
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Breast",
+   "map_path": "Surgery > Professorial appointment > SURGE > Short cases > Breast",
+   "folder": "Breast",
+   "images": 14,
+   "map_images": 0,
+   "video": "Y",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 13,
+   "name": "Gynaecomastia",
+   "note": "gynaecomastia",
+   "map": null,
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Breast",
+   "map_path": null,
+   "folder": "Breast",
+   "images": 3,
+   "map_images": 0,
+   "video": "N",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 14,
+   "name": "Inguinal hernia",
+   "note": "inguinal-hernia",
+   "map": null,
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Hernia",
+   "map_path": null,
+   "folder": "Hernia",
+   "images": 2,
+   "map_images": 0,
+   "video": "N",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 15,
+   "name": "Femoral hernia",
+   "note": "femoral-hernia",
+   "map": null,
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Hernia",
+   "map_path": null,
+   "folder": "Hernia",
+   "images": 2,
+   "map_images": 0,
+   "video": "N",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 16,
+   "name": "Paraumbilical hernia",
+   "note": "paraumbilical-hernia",
+   "map": null,
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Hernia",
+   "map_path": null,
+   "folder": "Hernia",
+   "images": 7,
+   "map_images": 0,
+   "video": "N",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 17,
+   "name": "Parotid",
+   "note": "parotid-lump",
+   "map": "parotid-lump",
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Head & Neck",
+   "map_path": "Surgery > Professorial appointment > SURGE > Short cases > Head & Neck",
+   "folder": "Head & Neck",
+   "images": 6,
+   "map_images": 0,
+   "video": "Y",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 18,
+   "name": "Submandibular",
+   "note": "submandibular-lump",
+   "map": "submandibular-lump",
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Head & Neck",
+   "map_path": "Surgery > Professorial appointment > SURGE > Short cases > Head & Neck",
+   "folder": "Head & Neck",
+   "images": 6,
+   "map_images": 0,
+   "video": "N",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 19,
+   "name": "Varicose veins",
+   "note": "varicose-veins",
+   "map": "varicose-veins",
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > UL & LL",
+   "map_path": "Surgery > Professorial appointment > SURGE > Short cases > UL & LL",
+   "folder": "UL & LL",
+   "images": 4,
+   "map_images": 0,
+   "video": "Y",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 20,
+   "name": "Scrotal lumps",
+   "note": null,
+   "map": null,
+   "note_path": null,
+   "map_path": null,
+   "folder": null,
+   "images": 0,
+   "map_images": 0,
+   "video": "N",
+   "status": "missing",
+   "in_sc": null
+  },
+  {
+   "case": 21,
+   "name": "Carpal tunnel",
+   "note": null,
+   "map": null,
+   "note_path": null,
+   "map_path": null,
+   "folder": null,
+   "images": 0,
+   "map_images": 0,
+   "video": "N",
+   "status": "missing",
+   "in_sc": null
+  },
+  {
+   "case": 22,
+   "name": "Radial nerve palsy",
+   "note": null,
+   "map": null,
+   "note_path": null,
+   "map_path": null,
+   "folder": null,
+   "images": 0,
+   "map_images": 0,
+   "video": "N",
+   "status": "missing",
+   "in_sc": null
+  },
+  {
+   "case": 23,
+   "name": "Ulnar nerve palsy",
+   "note": null,
+   "map": null,
+   "note_path": null,
+   "map_path": null,
+   "folder": null,
+   "images": 0,
+   "map_images": 0,
+   "video": "N",
+   "status": "missing",
+   "in_sc": null
+  },
+  {
+   "case": 24,
+   "name": "Trigger finger",
+   "note": null,
+   "map": null,
+   "note_path": null,
+   "map_path": null,
+   "folder": null,
+   "images": 0,
+   "map_images": 0,
+   "video": "N",
+   "status": "missing",
+   "in_sc": null
+  },
+  {
+   "case": 25,
+   "name": "Baker's cyst",
+   "note": null,
+   "map": null,
+   "note_path": null,
+   "map_path": null,
+   "folder": null,
+   "images": 0,
+   "map_images": 0,
+   "video": "N",
+   "status": "missing",
+   "in_sc": null
+  },
+  {
+   "case": 26,
+   "name": "Amputated stump",
+   "note": null,
+   "map": null,
+   "note_path": null,
+   "map_path": null,
+   "folder": null,
+   "images": 0,
+   "map_images": 0,
+   "video": "N",
+   "status": "missing",
+   "in_sc": null
+  },
+  {
+   "case": 27,
+   "name": "Cellulitis",
+   "note": null,
+   "map": null,
+   "note_path": null,
+   "map_path": null,
+   "folder": null,
+   "images": 0,
+   "map_images": 0,
+   "video": "N",
+   "status": "missing",
+   "in_sc": null
+  },
+  {
+   "case": 28,
+   "name": "Stomas",
+   "note": null,
+   "map": null,
+   "note_path": null,
+   "map_path": null,
+   "folder": null,
+   "images": 0,
+   "map_images": 0,
+   "video": "N",
+   "status": "missing",
+   "in_sc": null
+  },
+  {
+   "case": 29,
+   "name": "POP upper",
+   "note": "pop-casts-upper-limb",
+   "map": "pop-casts",
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Orthopaedics",
+   "map_path": "Surgery > Professorial appointment > SURGE > Short cases > Orthopaedics",
+   "folder": "Orthopaedics",
+   "images": 12,
+   "map_images": 0,
+   "video": "N",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 30,
+   "name": "POP lower",
+   "note": "pop-casts-lower-limb",
+   "map": "pop-casts",
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Orthopaedics",
+   "map_path": "Surgery > Professorial appointment > SURGE > Short cases > Orthopaedics",
+   "folder": "Orthopaedics",
+   "images": 10,
+   "map_images": 0,
+   "video": "N",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 31,
+   "name": "External fixators",
+   "note": "external-fixators",
+   "map": "external-fixators",
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Orthopaedics",
+   "map_path": "Surgery > Professorial appointment > SURGE > Short cases > Orthopaedics",
+   "folder": "Orthopaedics",
+   "images": 12,
+   "map_images": 0,
+   "video": "Y",
+   "status": "present",
+   "in_sc": true
+  },
+  {
+   "case": 32,
+   "name": "Intercostal tube",
+   "note": "intercostal-tube",
+   "map": "intercostal-tube",
+   "note_path": "Surgery > Professorial appointment > SURGE > Short cases > Thorax",
+   "map_path": "Surgery > Professorial appointment > SURGE > Short cases > Thorax",
+   "folder": "Thorax",
+   "images": 9,
+   "map_images": 0,
+   "video": "Y",
+   "status": "present",
+   "in_sc": true
+  }
+ ],
+ "not_in_sc": [
+  {
+   "kind": "note",
+   "slug": "abdominal-pain-dyspepsia-history",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Dyspepsia"
+  },
+  {
+   "kind": "note",
+   "slug": "achalasia",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Dysphagia"
+  },
+  {
+   "kind": "note",
+   "slug": "acute-cholecystitis",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Obstructive jaundice"
+  },
+  {
+   "kind": "note",
+   "slug": "bph",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > LUTS"
+  },
+  {
+   "kind": "note",
+   "slug": "crest-scleroderma",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Dysphagia"
+  },
+  {
+   "kind": "note",
+   "slug": "duodenal-ulcer",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Dyspepsia"
+  },
+  {
+   "kind": "note",
+   "slug": "dysphagia-history",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Dysphagia"
+  },
+  {
+   "kind": "note",
+   "slug": "dysphagia-viva-questions",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Dysphagia"
+  },
+  {
+   "kind": "note",
+   "slug": "endoscopic-procedures",
+   "path": "Surgery > Professorial appointment > Instruments & procedures"
+  },
+  {
+   "kind": "note",
+   "slug": "gallstones",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Obstructive jaundice"
+  },
+  {
+   "kind": "note",
+   "slug": "gastric-carcinoma",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Dyspepsia"
+  },
+  {
+   "kind": "note",
+   "slug": "gastric-ulcer",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Dyspepsia"
+  },
+  {
+   "kind": "note",
+   "slug": "h-pylori",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Dyspepsia"
+  },
+  {
+   "kind": "note",
+   "slug": "haematuria-history",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Haematuria"
+  },
+  {
+   "kind": "note",
+   "slug": "long-case-rhc-pain",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Obstructive jaundice"
+  },
+  {
+   "kind": "note",
+   "slug": "pancreatitis",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Obstructive jaundice"
+  },
+  {
+   "kind": "note",
+   "slug": "peptic-ulcer-disease",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Dyspepsia"
+  },
+  {
+   "kind": "note",
+   "slug": "peripheral-arterial-disease",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > PVD"
+  },
+  {
+   "kind": "note",
+   "slug": "plummer-vinson",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Dysphagia"
+  },
+  {
+   "kind": "note",
+   "slug": "pr-bleeding",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > PR bleeding"
+  },
+  {
+   "kind": "note",
+   "slug": "surgery-long-cases-quick-revision",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases"
+  },
+  {
+   "kind": "note",
+   "slug": "urinary-calculi",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Haematuria"
+  },
+  {
+   "kind": "note",
+   "slug": "urinary-tract-carcinoma",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Haematuria"
+  },
+  {
+   "kind": "note",
+   "slug": "uti",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Haematuria"
+  },
+  {
+   "kind": "map",
+   "slug": "abdominal-pain",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Dyspepsia"
+  },
+  {
+   "kind": "map",
+   "slug": "dysphagia",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Dysphagia"
+  },
+  {
+   "kind": "map",
+   "slug": "haematuria",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Haematuria"
+  },
+  {
+   "kind": "map",
+   "slug": "long-case-rhc-pain",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Obstructive jaundice"
+  },
+  {
+   "kind": "map",
+   "slug": "peptic-ulcer-disease",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > Dyspepsia"
+  },
+  {
+   "kind": "map",
+   "slug": "peripheral-arterial-disease",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases > PVD"
+  },
+  {
+   "kind": "map",
+   "slug": "surgery-long-cases",
+   "path": "Surgery > Professorial appointment > SURGE > Long cases"
+  }
+ ],
+ "extra_in_sc": [
+  "ischemic-ulcer (Ulcers)",
+  "ilizarov-fixator (Orthopaedics)",
+  "linear-fixator (Orthopaedics)",
+  "malignant-ulcer (Ulcers)",
+  "neuropathic-ulcer (Ulcers)",
+  "venous-ulcer (Ulcers)",
+  "lumbar-hernia (Hernia)"
+ ],
+ "searches": {
+  "Ilizarov": [
+   "note:ilizarov-fixator",
+   "note:external-fixators",
+   "map_node:external-fixators#n_83ab4a6624",
+   "map_node:external-fixators#n_04d9d4c8e0",
+   "map_node:external-fixators#n_23b4d12828",
+   "map_node:external-fixators#n_6054d3ac89",
+   "map_node:external-fixators#n_e6f057bff5"
+  ],
+  "POP slab": [
+   "note:pop-casts-lower-limb",
+   "note:pop-casts-upper-limb",
+   "map_node:pop-casts#n_a99795ef05",
+   "map_node:pop-casts#n_15a7f748a4"
+  ],
+  "intercostal": [
+   "note:intercostal-tube",
+   "map_node:intercostal-tube#n_d47b8820c8"
+  ],
+  "chest drain": [
+   "note:intercostal-tube",
+   "map_node:intercostal-tube#n_e42fef5330",
+   "map_node:intercostal-tube#n_3c5bfc5f10"
+  ],
+  "parotid": [
+   "note:parotid-lump",
+   "note:submandibular-lump",
+   "note:gynaecomastia",
+   "map_node:parotid-lump#n_7563e10c55",
+   "map_node:parotid-lump#n_adac603615",
+   "map_node:parotid-lump#n_ea909bb166",
+   "map_node:submandibular-lump#n_eb43f0c576",
+   "map_node:parotid-lump#n_418f51b742",
+   "map_node:parotid-lump#n_59a07cd702",
+   "map_node:parotid-lump#n_90bbb29888",
+   "map_node:parotid-lump#n_6a18a6e93e"
+  ],
+  "submandibular": [
+   "note:submandibular-lump",
+   "map_node:submandibular-lump#n_2ccd9b5536",
+   "map_node:submandibular-lump#n_64c9ce510d",
+   "map_node:submandibular-lump#n_a52a545be4",
+   "map_node:submandibular-lump#n_ad7a52f3d3",
+   "map_node:submandibular-lump#n_dfd90439cb",
+   "map_node:submandibular-lump#n_e6836f8e40",
+   "map_node:submandibular-lump#n_eb43f0c576",
+   "map_node:submandibular-lump#n_ed50eed3b1",
+   "map_node:submandibular-lump#n_f0a3bc6917",
+   "map_node:submandibular-lump#n_fa68274b60"
+  ],
+  "post mastectomy": [
+   "note:post-mastectomy",
+   "note:mastectomy-post-op",
+   "map_node:post-mastectomy#n_d642e3dd18"
+  ],
+  "goitre": [
+   "note:thyroid-examination",
+   "map_node:thyroid-examination#n_3b4e15b4a3"
+  ]
+ },
+ "refs": {
+  "external-fixators": {
+   "before": 1,
+   "after": 12
+  },
+  "linear-fixator": {
+   "before": 0,
+   "after": 0
+  },
+  "ilizarov-fixator": {
+   "before": 1,
+   "after": 1
+  },
+  "post-mastectomy": {
+   "before": 4,
+   "after": 14
+  },
+  "parotid-lump": {
+   "before": 0,
+   "after": 6
+  },
+  "submandibular-lump": {
+   "before": 0,
+   "after": 6
+  },
+  "pop-casts-upper-limb": {
+   "before": 0,
+   "after": 12
+  },
+  "pop-casts-lower-limb": {
+   "before": 0,
+   "after": 10
+  },
+  "intercostal-tube": {
+   "before": 0,
+   "after": 9
+  },
+  "thyroid-examination": {
+   "before": 19,
+   "after": 19
+  }
+ }
+}
