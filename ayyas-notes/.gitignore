@@ -12,3 +12,6 @@ dev-server.log
 shots-run.txt
 scripts/import/sc-batch2/shots-result.json
 __pycache__/
+
+SC book.pdf
+scripts/import/sc-batch3/shots-result.json

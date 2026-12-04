@@ -25,6 +25,11 @@ export const NOTES = {
   ...group(`${SC}/orthopaedics`, ['external-fixators', 'linear-fixator', 'ilizarov-fixator', 'pop-casts-upper-limb', 'pop-casts-lower-limb']),
   ...group(`${SC}/head-neck`, ['parotid-lump', 'submandibular-lump']),
   ...group(`${SC}/thorax`, ['intercostal-tube']),
+  // short-case batch 3 (Cases 20-28)
+  ...group(`${SC}/scrotal-lumps`, ['scrotal-lumps']),
+  ...group(`${SC}/nerve-palsies`, ['carpal-tunnel-syndrome', 'radial-nerve-palsy', 'ulnar-nerve-palsy']),
+  ...group(`${SC}/ul-ll`, ['trigger-finger', 'bakers-cyst', 'amputated-stump', 'cellulitis']),
+  ...group(`${SC}/stomas`, ['stomas']),
   'surgery-long-cases-quick-revision': { cat: LC, review: 'No category given: overview note placed at the Long cases level. Ayya to confirm.' },
 };
 
@@ -47,5 +52,14 @@ export const MAPS = {
   'submandibular-lump': { cat: `${SC}/head-neck` },
   'intercostal-tube': { cat: `${SC}/thorax` },
   'post-mastectomy': { cat: `${SC}/breast` },
+  'scrotal-lumps': { cat: `${SC}/scrotal-lumps` },
+  'carpal-tunnel-syndrome': { cat: `${SC}/nerve-palsies` },
+  'radial-nerve-palsy': { cat: `${SC}/nerve-palsies` },
+  'ulnar-nerve-palsy': { cat: `${SC}/nerve-palsies` },
+  'trigger-finger': { cat: `${SC}/ul-ll` },
+  'bakers-cyst': { cat: `${SC}/ul-ll` },
+  'amputated-stump': { cat: `${SC}/ul-ll` },
+  cellulitis: { cat: `${SC}/ul-ll` },
+  stomas: { cat: `${SC}/stomas` },
   'surgery-long-cases': { cat: LC, review: 'No category given: overview map placed at the Long cases level. Ayya to confirm.' },
 };
