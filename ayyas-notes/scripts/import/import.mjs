@@ -97,7 +97,7 @@ const orphans = [...media.values()].filter(m => !usedSha.has(m.sha));
 const dupes = [...media.values()].filter(m => m.legacy.length > 1);
 const L = a => a.length ? a.map(x => `- ${x}`).join('\n') : '- none';
 const md = `# import-report.md
-Generated ${new Date().toISOString()} (${DRY ? 'dry run: no database access in this run; the live import of batch 2 is described in the last section' : 'live import'}).
+Generated ${new Date().toISOString()} (${DRY ? 'dry run: no database access in this run; the live imports of the short-case batches are described in the last sections' : 'live import'}).
 
 ## Summary
 - Notes ${noteRows.length}/${notes.length}, maps ${mapRows.length}/${maps.length}
@@ -130,8 +130,9 @@ Note: "Long case" and "Surgery" are not body systems; the old field was inconsis
 ${L([...report.broken, ...report.oddities])}
 `;
 // optional hand-off section written by scripts/import/sc-batch2/report.py (batch details, before/after counts, audit)
-const extra = path.join(import.meta.dirname, 'sc-batch2', 'report-section.md');
-const mdFull = md + (fs.existsSync(extra) ? '\n' + fs.readFileSync(extra, 'utf8') : '');
+const extras = fs.readdirSync(import.meta.dirname).filter(d => /^sc-batch\d+$/.test(d)).sort()
+  .map(d => path.join(import.meta.dirname, d, 'report-section.md')).filter(f => fs.existsSync(f));
+const mdFull = md + extras.map(f => '\n' + fs.readFileSync(f, 'utf8')).join('');
 if (!ONLY.length) fs.writeFileSync(path.join(ROOT, 'import-report.md'), mdFull);
 console.log(md.split('\n').slice(0, 12).join('\n'));
 if (DRY) process.exit(0);
