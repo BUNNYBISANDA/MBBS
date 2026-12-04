@@ -1,0 +1,25 @@
+{
+ "notes_new": [
+  "parotid-lump",
+  "submandibular-lump",
+  "pop-casts-upper-limb",
+  "pop-casts-lower-limb",
+  "intercostal-tube"
+ ],
+ "notes_updated": [
+  "post-mastectomy",
+  "external-fixators",
+  "thyroid-examination"
+ ],
+ "maps_new": [
+  "post-mastectomy",
+  "parotid-lump",
+  "submandibular-lump",
+  "pop-casts",
+  "intercostal-tube"
+ ],
+ "maps_updated": [
+  "external-fixators",
+  "thyroid-examination"
+ ]
+}

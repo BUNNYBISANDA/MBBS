@@ -20,7 +20,11 @@ export const NOTES = {
   ...group(`${SC}/hernia`, ['inguinal-hernia', 'femoral-hernia', 'paraumbilical-hernia', 'lumbar-hernia']),
   ...group(`${SC}/breast`, ['breast-examination', 'mastectomy-post-op', 'post-mastectomy', 'gynaecomastia']),
   ...group(`${SC}/ul-ll`, ['varicose-veins']),
-  ...group(IP, ['external-fixators', 'linear-fixator', 'ilizarov-fixator', 'endoscopic-procedures']),
+  ...group(IP, ['endoscopic-procedures']),
+  // short-case batch (Cases 12, 17, 18, 29-32): external fixators move from Instruments & procedures to SC > Orthopaedics
+  ...group(`${SC}/orthopaedics`, ['external-fixators', 'linear-fixator', 'ilizarov-fixator', 'pop-casts-upper-limb', 'pop-casts-lower-limb']),
+  ...group(`${SC}/head-neck`, ['parotid-lump', 'submandibular-lump']),
+  ...group(`${SC}/thorax`, ['intercostal-tube']),
   'surgery-long-cases-quick-revision': { cat: LC, review: 'No category given: overview note placed at the Long cases level. Ayya to confirm.' },
 };
 
@@ -37,6 +41,11 @@ export const MAPS = {
   'thyroid-examination': { cat: `${SC}/thyroid` },
   'thyroidectomy-post-op': { cat: `${SC}/thyroid` },
   'varicose-veins': { cat: `${SC}/ul-ll` },
-  'external-fixators': { cat: IP },
+  'external-fixators': { cat: `${SC}/orthopaedics` },
+  'pop-casts': { cat: `${SC}/orthopaedics` },
+  'parotid-lump': { cat: `${SC}/head-neck` },
+  'submandibular-lump': { cat: `${SC}/head-neck` },
+  'intercostal-tube': { cat: `${SC}/thorax` },
+  'post-mastectomy': { cat: `${SC}/breast` },
   'surgery-long-cases': { cat: LC, review: 'No category given: overview map placed at the Long cases level. Ayya to confirm.' },
 };
